@@ -1,0 +1,117 @@
+--- a/lib/screens/calculator_screen.dart
++++ b/lib/screens/calculator_screen.dart
+@@ -1,3 +1,4 @@
++import 'dart:math' as math;
+ import 'package:flutter/material.dart';
+ 
+ import 'package:calculator/widgets/header_display.dart';
+@@ -21,16 +22,25 @@
+   }
+ 
+   Widget _buildBody() {
+-    return const Padding(
+-      padding: EdgeInsets.symmetric(horizontal: kSidePadding),
+-      child: Column(
+-        crossAxisAlignment: CrossAxisAlignment.stretch,
+-        children: [
+-          Expanded(child: HeaderDisplay()),
+-          InputPad(),
+-          SizedBox(height: kSidePadding),
+-        ],
+-      ),
+-    );
++    return LayoutBuilder(builder: (context, constraints) {
++      final width = math.min(constraints.maxWidth,
++          math.max(28.0, (constraints.maxHeight - 100) * 0.75 + 28));
++      return Center(
++        child: SizedBox(
++          width: width,
++          child: const Padding(
++            padding: EdgeInsets.symmetric(horizontal: kSidePadding),
++            child: Column(
++              crossAxisAlignment: CrossAxisAlignment.stretch,
++              children: [
++                Expanded(child: HeaderDisplay()),
++                InputPad(),
++                SizedBox(height: kSidePadding),
++              ],
++            ),
++          ),
++        ),
++      );
++    });
+   }
+ }
+--- a/lib/widgets/input_button.dart
++++ b/lib/widgets/input_button.dart
+@@ -1,6 +1,5 @@
+ import 'package:flutter/cupertino.dart';
+ import 'package:flutter/material.dart';
+-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+ import 'package:provider/provider.dart';
+ 
+ import 'package:calculator/models/input_type.dart';
+@@ -75,21 +74,21 @@
+       case InputType.point:
+         return _getTextSymbol('.');
+       case InputType.addition:
+-        return _getIconSymbol(FontAwesomeIcons.plus);
++        return _getIconSymbol(const IconData(0x2b, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.subtraction:
+-        return _getIconSymbol(FontAwesomeIcons.minus);
++        return _getIconSymbol(const IconData(0xf068, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.multiplication:
+-        return _getIconSymbol(FontAwesomeIcons.xmark);
++        return _getIconSymbol(const IconData(0xf00d, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.division:
+-        return _getIconSymbol(FontAwesomeIcons.divide);
++        return _getIconSymbol(const IconData(0xf529, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.equality:
+-        return _getIconSymbol(FontAwesomeIcons.equals);
++        return _getIconSymbol(const IconData(0x3d, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.clear:
+         return _getTextSymbol('C');
+       case InputType.delete:
+-        return _getIconSymbol(FontAwesomeIcons.deleteLeft);
++        return _getIconSymbol(const IconData(0xf55a, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       case InputType.percent:
+-        return _getIconSymbol(FontAwesomeIcons.percent);
++        return _getIconSymbol(const IconData(0x25, fontFamily: 'FontAwesomeSolid', fontPackage: 'font_awesome_flutter'));
+       default:
+         return _getTextSymbol(inputType.name.replaceFirst('number', ''));
+     }
+@@ -98,7 +97,7 @@
+   Widget _getIconSymbol(IconData iconData) {
+     return Padding(
+       padding: EdgeInsets.all(size.height * _kIconButtonPadding),
+-      child: FittedBox(child: FaIcon(iconData)),
++      child: FittedBox(child: Icon(iconData)),
+     );
+   }
+ 
+--- a/lib/widgets/input_pad.dart
++++ b/lib/widgets/input_pad.dart
+@@ -1,6 +1,5 @@
+ import 'package:flutter/material.dart';
+ import 'package:calculator/models/input_type.dart';
+-import 'package:calculator/screens/calculator_screen.dart';
+ import 'package:calculator/widgets/input_button.dart';
+ 
+ const _inputPadOrder = [
+@@ -30,7 +29,8 @@
+ 
+   @override
+   Widget build(BuildContext context) {
+-    var width = MediaQuery.of(context).size.width - 2 * kSidePadding;
++    return LayoutBuilder(builder: (context, constraints) {
++    var width = constraints.maxWidth;
+     var buttonsSize = width / 4 * 0.9;
+     var buttonSpace = (width - buttonsSize * 4) / 3;
+ 
+@@ -48,5 +48,6 @@
+           )
+           .toList(),
+     );
++    });
+   }
+ }

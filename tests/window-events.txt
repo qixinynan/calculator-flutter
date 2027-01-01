@@ -1,0 +1,24 @@
+capture initial
+down 50 320
+up 50 320
+wait 350
+capture seven
+down 299 320
+up 299 320
+wait 350
+capture multiply
+down 133 320
+up 133 320
+wait 350
+capture eight
+down 299 570
+up 299 570
+wait 350
+capture result
+resize 1200 800 1
+wait 350
+capture maximized
+resize 700 1240 2
+wait 350
+capture retina
+close

@@ -1,0 +1,16 @@
+{
+  "id": "flutter-calculator",
+  "name": "Calculator",
+  "version": "1.0.0",
+  "window": {
+    "width": 350,
+    "height": 620
+  },
+  "icon": "starium/icon.png",
+  "sdk_fonts": {
+    "fonts/MaterialIcons-Regular.otf": "MaterialIcons-Regular.otf",
+    "fonts/Roboto-Regular.ttf": "Roboto-Regular.ttf",
+    "fonts/Roboto-Medium.ttf": "Roboto-Medium.ttf",
+    "fonts/Roboto-Bold.ttf": "Roboto-Bold.ttf"
+  }
+}

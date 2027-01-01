@@ -1,0 +1,12 @@
+.dart_tool/
+.pub-cache/
+.flutter-plugins*
+.packages
+build/
+*.sap/
+*.tar.gz
+*.so
+*.pem
+*.key
+__pycache__/
+.DS_Store

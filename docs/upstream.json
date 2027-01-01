@@ -1,0 +1,121 @@
+{
+  "upstream": {
+    "repository": "https://github.com/rohanps630/Calculator-Flutter",
+    "commit": "0e1601ef651282fd101fe8e4bcc4644ea9c4a6c6",
+    "archive_sha256": "1a755a54a91846dfefa87c0cd9b3f2a806868365b6be1297e65e36ac81ba97ed"
+  },
+  "app": {
+    "package": "calculator",
+    "id": "flutter-calculator",
+    "name": "Calculator",
+    "version": "1.0.0",
+    "width": 350,
+    "height": 620
+  },
+  "license": "Unlicense",
+  "framework": {
+    "version": "3.50.4",
+    "dart": "3.14.4",
+    "framework_revision": "fd84ba6db81a704a5cc59ea539c3ecc244c930b3",
+    "engine_revision": "9cd60c2018612c4602571f959abc20236181c996",
+    "experimental_engine_source": "https://github.com/ardera/flutter-ci/releases/tag/engine/9cd60c2018612c4602571f959abc20236181c996"
+  },
+  "pub_archives": {
+    "provider": {
+      "version": "6.1.1",
+      "sha256": "9a96a0a19b594dbc5bf0f1f27d2bc67d5f95957359b461cd9feb44ed6ae75096",
+      "languageVersion": "2.12"
+    },
+    "nested": {
+      "version": "1.0.0",
+      "sha256": "03bac4c528c64c95c722ec99280375a6f2fc708eec17c7b3f07253b626cd2a20",
+      "languageVersion": "2.12"
+    },
+    "math_expressions": {
+      "version": "2.4.0",
+      "sha256": "3576593617c3870d75728a751f6ec6e606706d44e363f088ac394b5a28a98064",
+      "languageVersion": "2.12"
+    },
+    "font_awesome_flutter": {
+      "version": "10.6.0",
+      "sha256": "52671aea66da73b58d42ec6d0912b727a42248dd9a7c76d6c20f275783c48c08",
+      "languageVersion": "3.0"
+    },
+    "cupertino_icons": {
+      "version": "1.0.6",
+      "sha256": "d57953e10f9f8327ce64a508a355f0b1ec902193f66288e8cb5070e7c47eeb2d",
+      "languageVersion": "2.19"
+    }
+  },
+  "system_font_artifacts_sha256": {
+    "MaterialIcons-Regular.otf": "d9865b671a09d683d13a863089d8825e0f61a37696ce5d7d448bc8023aa62453",
+    "Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+    "Roboto-Medium.ttf": "f205cc511821ea56078a105557fcea6253129404d411c997e1866fbd006abb68",
+    "Roboto-Bold.ttf": "7d0b991ee3e0be7af01ad7ea8cd2beea6c00a25e679a0226b6737f079aafff86"
+  },
+  "pretendard_fonts_sha256": {
+    "Pretendard-Regular.ttf": "ab7eeebe87a31c7b046f6435b56fbcd1992050874f82e22df460aa5bb4674df2",
+    "Pretendard-SemiBold.ttf": "e1df81a8424b8f649af0ec13bcb1a061a74379455af08bc130bd749c904835ba"
+  },
+  "additional_licenses": {
+    "pretendard": {
+      "url": "https://raw.githubusercontent.com/orioncactus/pretendard/v1.3.1/LICENSE",
+      "sha256": "d31ddd9f2bed32fd7e302a205cf2380ba0de6529152d239ef99cfb6f261bfc04"
+    },
+    "fontawesome": {
+      "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.4.2/LICENSE.txt",
+      "sha256": "0aa8f86525273b2efa4f40f4272a188e187704252170e979dc06879adf68d43c"
+    }
+  },
+  "app_asset_sha256": {
+    "LICENSE": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "starium/icon.png": "48087bf4b80c7e20f9120db97e911e6d4cb76e808c9b9cc125d2078cdedbceb8",
+    "licenses/provider.txt": "fccaeae95a39c93176de9321c734c90d8e36f465c48fcf278840844d8eab1af4",
+    "licenses/nested.txt": "fccaeae95a39c93176de9321c734c90d8e36f465c48fcf278840844d8eab1af4",
+    "licenses/math_expressions.txt": "625ae75ed290c6a298f4ff169165e506381cad3ad2a7e4208e3f1b76965acf95",
+    "licenses/font_awesome_flutter.txt": "b1ef710c681865af92af12d5e772613a673834ec580d5a47a585440e9968389f",
+    "licenses/cupertino_icons.txt": "310d6ab6483280280c9db122bded0a63c09558bc5743720f61dbcbb494db370a",
+    "fonts/Pretendard-Regular.ttf": "ab7eeebe87a31c7b046f6435b56fbcd1992050874f82e22df460aa5bb4674df2",
+    "fonts/Pretendard-SemiBold.ttf": "e1df81a8424b8f649af0ec13bcb1a061a74379455af08bc130bd749c904835ba",
+    "licenses/pretendard-OFL.txt": "d31ddd9f2bed32fd7e302a205cf2380ba0de6529152d239ef99cfb6f261bfc04",
+    "licenses/fontawesome-fonts-OFL.txt": "0aa8f86525273b2efa4f40f4272a188e187704252170e979dc06879adf68d43c"
+  },
+  "prior_candidate_archive_sha256": "63e2f51d47813d4ee35ae74f1d5ff31d276434e88274a474cee7934c3dd06b47",
+  "source_text_transfer_sha256": "4aa6152c8c3e8e4da73add699f465e3547e5d242e9058e3de1a2aad0a52516dd",
+  "upstream_text_files_sha256": {
+    "LICENSE": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "lib/main.dart": "2bd1cc2fe401796d1c0e3e659938a0bf4d26cade5f8961b2378822ae12ca367c",
+    "lib/models/input_type.dart": "55b94dfa1084c21af44e8e1d497238b4f930d5d68445eee25fc0646c40d80b85",
+    "lib/screens/calculator_screen.dart": "da968d8eb58dc2b4bd5dd71aac49397b86945d699ed684d9177a3418c523ac68",
+    "lib/viewmodels/calculator_viewmodel.dart": "3215f4717939dcd651eae5dd05e91bd43b93a646c3c85bdb3a3130a4eea3dc5e",
+    "lib/viewmodels/theme_viewmodel.dart": "851c4ea841df94825822fa3f40f68976e18cfdd63115cdd9c289d1ac4b10c735",
+    "lib/widgets/header_display.dart": "ccf1352fd08a8165c18332d9f24f84578b34b3f74b905837be6239728073f841",
+    "lib/widgets/input_button.dart": "39e155c7681035f00661819c59ba26e314564d32e7b185a4c0622440519b03b1",
+    "lib/widgets/input_pad.dart": "4d23107e4449ee926503f7467719469ad1f059426939fdb2d5b0abc201b779f4",
+    "lib/widgets/theme_app_bar.dart": "4ec035ef033b45b4388c8dfa2cbc1c2f902eb00ce85cfdcc09fe608e9bf924a8",
+    "pubspec.lock": "b7040dfaf13c8cd8cb80e96d794edc69c625d87ba0b5636bc993e162f7ad2b99",
+    "pubspec.yaml": "8ec4a0ff0d592f0703e1eedd6f23aadc2b880fd160c300b4721fbb73d6dd984e"
+  },
+  "adapted_text_files_sha256": {
+    "lib/main.dart": "2bd1cc2fe401796d1c0e3e659938a0bf4d26cade5f8961b2378822ae12ca367c",
+    "lib/models/input_type.dart": "55b94dfa1084c21af44e8e1d497238b4f930d5d68445eee25fc0646c40d80b85",
+    "lib/screens/calculator_screen.dart": "16516d3831b37d4f2e936ef02b83621f5c386a05f649a85a6de69ed747693e17",
+    "lib/viewmodels/calculator_viewmodel.dart": "3215f4717939dcd651eae5dd05e91bd43b93a646c3c85bdb3a3130a4eea3dc5e",
+    "lib/viewmodels/theme_viewmodel.dart": "851c4ea841df94825822fa3f40f68976e18cfdd63115cdd9c289d1ac4b10c735",
+    "lib/widgets/header_display.dart": "ccf1352fd08a8165c18332d9f24f84578b34b3f74b905837be6239728073f841",
+    "lib/widgets/input_button.dart": "2bfe1d6281be9bc1e8067a370f3889780648eb112f318088afbd7733135b1ec8",
+    "lib/widgets/input_pad.dart": "fff217fe2efcf9a1ee3e846007b8dcde41846c6ac1c4eb10e9b7be02abd19deb",
+    "lib/widgets/theme_app_bar.dart": "4ec035ef033b45b4388c8dfa2cbc1c2f902eb00ce85cfdcc09fe608e9bf924a8"
+  },
+  "prior_candidate_app_name": "Flutter Calculator",
+  "prior_candidate_icon": {
+    "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+    "source": "upstream web/icons/Icon-192.png; replaced prior to public release to avoid third-party trademark use"
+  },
+  "icon": {
+    "source": "original geometric artwork generated exclusively for this project",
+    "generator": "starium/generate-icon.py",
+    "sha256": "48087bf4b80c7e20f9120db97e911e6d4cb76e808c9b9cc125d2078cdedbceb8",
+    "license": "Unlicense"
+  }
+}
